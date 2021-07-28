@@ -4,7 +4,7 @@ This library provides the following modules
 
 ### UI
 
-* [[An declarative UI Building framework inspired by SwiftUI/Android](UI Building framework)]
+* [[An declarative UI Building framework inspired by SwiftUI/Android](wiki/UI Building framework)]
 * Tons of highly customizable UI components
 * Extension to existing UI components
 * Theme support for better managing colors/dimensions/Fonts
