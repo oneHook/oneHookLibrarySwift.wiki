@@ -1,3 +1,5 @@
+## Overview
+
 Inspired by SwiftUI/Android, this UI building framework makes UI building faster and easier with the help of low level `UIKit` APIs
 
 For example, assume you are trying to make a `UITableViewCell` rendering the following
@@ -29,3 +31,16 @@ contentView.addSubview(linearlayout.apply {
      $0.addSubview(selectionView)
 })
 ```
+
+If you are not familiar with `LinearLayout` `FrameLayout` `StackLayout` `GridLayout`, you can check out Android tutorial or look at more SwiftUI tutorial
+
+## Important Notes
+
+### To use this layout system, it requires you to have basic knowledge of Android or Swift UI
+
+### This UI Building/Layout system only works with UI components that 
+
+* extends from `BaseView` `BaseControl`
+* Any UI components provided by this library
+* Third-party UI components that have `LayoutParams` support, you can easily add support for any third-party UI components to work with this layout system by providing a `LayoutParams` instance and override `sizeThatFits`, a good example to look at is `EDActivityIndicator`
+ 
