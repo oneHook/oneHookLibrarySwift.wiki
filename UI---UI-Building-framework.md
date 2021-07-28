@@ -2,8 +2,6 @@ Inspired by SwiftUI/Android, this UI building framework makes UI building faster
 
 For example, assume you are trying to make a `UITableViewCell` rendering the following
 
-
-`
 contentView.addSubview(linearlayout.apply {
 
     $0.orientation = .horizontal
@@ -26,4 +24,3 @@ contentView.addSubview(linearlayout.apply {
      })
      $0.addSubview(selectionView)
 })
-`
