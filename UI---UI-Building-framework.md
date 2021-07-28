@@ -6,8 +6,7 @@ For example, assume you are trying to make a `UITableViewCell` rendering the fol
 
 Here is the code snippet that can give you such UI, you don't really need any `layoutSubviews` you don't have to worry about how many lines does the text have, it just works
 
-`
-
+```
 contentView.addSubview(linearlayout.apply {
     $0.orientation = .horizontal
     $0.paddingStart = Dimens.marginLarge
@@ -29,5 +28,4 @@ contentView.addSubview(linearlayout.apply {
      })
      $0.addSubview(selectionView)
 })
-
-`
+```
