@@ -5,6 +5,7 @@ For example, assume you are trying to make a `UITableViewCell` rendering the fol
 
 `
 contentView.addSubview(linearlayout.apply {
+
     $0.orientation = .horizontal
     $0.paddingStart = Dimens.marginLarge
     $0.paddingEnd = Dimens.marginLarge
